@@ -1,4 +1,7 @@
-\<!-- PHANTOMX | NEON CYBERPUNK GITHUB PROFILE -->
+\<!--
+&#x20; PHANTOMX | GitHub Profile README
+&#x20; Neon Cyberpunk Edition
+\-->
 
 \<div align="center">
 
@@ -8,12 +11,12 @@
 
 \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=900&color=00E5FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+digital+universe.;Developer+%7C+Builder+%7C+Explorer;Turning+ideas+into+reality.;Building.+Experimenting.+Innovating](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=19\&duration=3000\&pause=900\&color=00E5FF\&center=true\&vCenter=true\&width=650\&lines=Welcome+to+my+digital+universe.;Developer+%7C+Builder+%7C+Explorer;Turning+ideas+into+reality.;Building.+Experimenting.+Innovating)." />
 
-\<br/>\<br/>
+\<br/>
 
 \<a href="[https://github.com/itxphantomx](https://github.com/itxphantomx)">
-\<img src="[https://img.shields.io/badge/GitHub-PHANTOMX-050816?style=for-the-badge&logo=github&logoColor=00E5FF](https://img.shields.io/badge/GitHub-PHANTOMX-050816?style=for-the-badge\&logo=github\&logoColor=00E5FF)"/>
+\<img src="[https://img.shields.io/badge/GitHub-itxphantomx-0D1117?style=for-the-badge&logo=github&logoColor=00E5FF](https://img.shields.io/badge/GitHub-itxphantomx-0D1117?style=for-the-badge\&logo=github\&logoColor=00E5FF)"/>
 \</a>
-\<img src="[https://img.shields.io/badge/STATUS-EXPLORING-050816?style=for-the-badge&labelColor=050816&color=00D9FF](https://img.shields.io/badge/STATUS-EXPLORING-050816?style=for-the-badge\&labelColor=050816\&color=00D9FF)"/>
+\<img src="[https://img.shields.io/badge/STATUS-EXPLORING-0D1117?style=for-the-badge&labelColor=0D1117&color=00D9FF](https://img.shields.io/badge/STATUS-EXPLORING-0D1117?style=for-the-badge\&labelColor=0D1117\&color=00D9FF)"/>
 \<img src="[https://komarev.com/ghpvc/?username=itxphantomx&style=for-the-badge&color=0891B2&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=itxphantomx\&style=for-the-badge\&color=0891B2\&label=PROFILE+VIEWS)"/>
 
 \</div>
@@ -24,9 +27,9 @@
 
 \<div align="center">
 
-I'm a developer and technology enthusiast exploring programming, artificial intelligence, robotics and creative engineering.
+I'm a developer and technology enthusiast exploring the world of programming, artificial intelligence, robotics and creative engineering.
 
-I love experimenting with ideas, solving problems and building things that actually work.
+I enjoy experimenting, solving problems and turning random ideas into actual projects.
 
 **Not just writing code. Building possibilities.**
 
@@ -38,11 +41,11 @@ I love experimenting with ideas, solving problems and building things that actua
 
 \<div align="center">
 
-\<h3>💻 Languages\</h3>
+### 💻 Languages
 
 \<img src="[https://skillicons.dev/icons?i=python,js,html,css,cpp&theme=dark](https://skillicons.dev/icons?i=python,js,html,css,cpp\&theme=dark)" />
 
-\<h3>⚙️ Tools & Technologies\</h3>
+### ⚙️ Tools & Technologies
 
 \<img src="[https://skillicons.dev/icons?i=git,github,vscode,arduino,linux,opencv&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,arduino,linux,opencv\&theme=dark)" />
 
@@ -52,36 +55,38 @@ I love experimenting with ideas, solving problems and building things that actua
 
 \<h2 align="center">🚀 CURRENT EXPLORATIONS\</h2>
 
-\<table align="center"> \<tr> \<td width="50%" align="center">
+\<table align="center">
+\<tr>
+\<td width="50%">
 
 ### 🤖 Artificial Intelligence
 
-Computer Vision, MediaPipe and intelligent applications.
+Exploring computer vision, MediaPipe and intelligent applications.
 
-\</td>
-\<td width="50%" align="center">
+\</td> \<td width="50%">
 
 ### 🐍 Python Development
 
-Automation, applications and creative experiments.
+Creating automation tools, applications and experiments.
 
 \</td>
 \</tr>
 \<tr>
-\<td width="50%" align="center">
+\<td width="50%">
 
 ### ⚡ Robotics
 
-Smart systems, electronics and hardware experiments.
+Combining hardware, sensors and programming to build smart systems.
 
-\</td>
-\<td width="50%" align="center">
+\</td> \<td width="50%">
 
 ### 🌐 Web Development
 
-Interactive websites and browser-based experiences.
+Creating interactive websites and browser-based experiences.
 
-\</td> \</tr> \</table>
+\</td>
+\</tr>
+\</table>
 
 ---
 
@@ -93,9 +98,9 @@ Interactive websites and browser-based experiences.
 
 \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=itxphantomx&layout=compact&hide_border=true&bg_color=050816&title_color=00E5FF&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=itxphantomx\&layout=compact\&hide_border=true\&bg_color=050816\&title_color=00E5FF\&text_color=C9D1D9)" />
 
-\<br/>\<br/>
+\<br/>
 
-\<img width="95%" src="[https://streak-stats.demolab.com?user=itxphantomx&hide_border=true&background=050816&stroke=00D9FF&ring=00E5FF&fire=00D9FF&currStreakLabel=00E5FF&sideLabels=C9D1D9&dates=888888](https://streak-stats.demolab.com?user=itxphantomx\&hide_border=true\&background=050816\&stroke=00D9FF\&ring=00E5FF\&fire=00D9FF\&currStreakLabel=00E5FF\&sideLabels=C9D1D9\&dates=888888)" />
+\<img width="95%" src="[https://github-readme-streak-stats.herokuapp.com/?user=itxphantomx&hide_border=true&background=050816&stroke=00D9FF&ring=00E5FF&fire=00D9FF&currStreakLabel=00E5FF&sideLabels=C9D1D9&dates=888888](https://github-readme-streak-stats.herokuapp.com/?user=itxphantomx\&hide_border=true\&background=050816\&stroke=00D9FF\&ring=00E5FF\&fire=00D9FF\&currStreakLabel=00E5FF\&sideLabels=C9D1D9\&dates=888888)" />
 
 \</div>
 
@@ -105,7 +110,7 @@ Interactive websites and browser-based experiences.
 
 \<div align="center">
 
-\<img src="[https://raw.githubusercontent.com/itxphantomx/itxphantomx/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/itxphantomx/itxphantomx/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="PHANTOMX contribution snake animation"/>
+\<img src="[https://raw.githubusercontent.com/itxphantomx/itxphantomx/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/itxphantomx/itxphantomx/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="Contribution snake animation"/>
 
 \</div>
 
@@ -129,15 +134,7 @@ Interactive websites and browser-based experiences.
 
 ---
 
-\<h2 align="center">🌌 CONNECT WITH PHANTOMX\</h2>
-
 \<div align="center">
-
-\<a href="[https://github.com/itxphantomx](https://github.com/itxphantomx)">
-\<img src="[https://img.shields.io/badge/GitHub-Follow-050816?style=for-the-badge&logo=github&logoColor=00E5FF](https://img.shields.io/badge/GitHub-Follow-050816?style=for-the-badge\&logo=github\&logoColor=00E5FF)"/>
-\</a>
-
-\<br/>\<br/>
 
 \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,100:050816&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00D9FF,100:050816\&height=100\&section=footer)"/>
 
